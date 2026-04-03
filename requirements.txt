@@ -1,0 +1,6 @@
+gradio==6.11.0
+pydantic==2.12.5
+langchain==1.2.15
+langchain-community==0.4.1
+langchain-openai==1.1.12
+python-dotenv==1.2.2
